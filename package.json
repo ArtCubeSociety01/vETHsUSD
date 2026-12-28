@@ -11,8 +11,8 @@
 		"biome": "biome check"
 	},
 	"dependencies": {
-		"ethers": "6.17.0",
-		"image-size": "2.0.2"
+		"ethers": "6.18.0",
+		"image-size": "2.4.0"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "1.9.4",
